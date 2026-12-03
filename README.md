@@ -1,4 +1,4 @@
-# OpenMuse blueprint — not maintained by Vixona
+# OpenMuse blueprint - not maintained by Vixona
 
 This repository is an unmodified deployment blueprint of
 [CopilotKit/openmuse](https://github.com/CopilotKit/openmuse). It was created
